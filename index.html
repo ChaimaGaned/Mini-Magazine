@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Magazine en Ligne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header avec carrousel intégré -->
+    <div class="header-with-carousel">
+        <div class="carousel">
+            <div class="carousel-slide carousel-slide-1 active"></div>
+            <div class="carousel-slide carousel-slide-2"></div>
+            <div class="carousel-slide carousel-slide-3"></div>
+        </div>
+        
+        <div class="header-content">
+            <h1>Mini Magazine</h1>
+            <p>Explorez nos derniers articles</p>
+            <a href="#contact" class="contact-btn">Contactez-nous</a>
+        </div>
+        
+        <button class="carousel-btn carousel-prev">&#10094;</button>
+        <button class="carousel-btn carousel-next">&#10095;</button>
+        
+        <div class="carousel-nav">
+            <div class="carousel-dot active"></div>
+            <div class="carousel-dot"></div>
+            <div class="carousel-dot"></div>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Catégories</h2>
+            <ul>
+                <li><a href="#scientifique" data-page="scientifique.html">Scientifique</a></li>
+                <li><a href="#litterature" data-page="litterature.html">Littérature</a></li>
+                <li><a href="#technologie" data-page="technologie.html">Technologie</a></li>
+                <li><a href="#sport" data-page="sport.html">Sport</a></li>
+            </ul>
+        </aside>
+        
+
+        <!-- Articles récents -->
+        <section class="articles">
+            <h2>Articles récents</h2>
+            <div class="grid">
+                <a href="pages/article1.html" class="article-link">
+                <article>
+                    <img src="https://picsum.photos/400/250?random=1" alt="Article 1">
+                    <h3>Découverte scientifique majeure</h3>
+                    <p>Un regard sur la nouvelle avancée dans le domaine de la physique quantique...</p>
+                    <div class="actions">
+                        <button class="like-btn">❤️ <span>0</span></button>
+                        <button class="comment-btn">💬</button>
+                    </div>
+                    <!-- Liste pour commentaires -->
+                    <ul class="comments-list" style="display: none;"></ul>
+                </article>
+                </a>
+
+                <a href="pages/article2.html" class="article-link">
+                <article>
+                    <img src="https://picsum.photos/400/250?random=2" alt="Article 2">
+                    <h3>Les secrets de la littérature moderne</h3>
+                    <p>Comment les écrivains d'aujourd'hui transforment la narration classique...</p>
+                    <div class="actions">
+                        <button class="like-btn">❤️ <span>0</span></button>
+                        <button class="comment-btn">💬</button>
+                    </div>
+                    <!-- Liste  pour  commentaires -->
+                    <ul class="comments-list" style="display: none;"></ul>
+                </article>
+                </a>
+
+                <a href="pages/article3.html" class="article-link">
+                <article>
+                    <img src="https://picsum.photos/400/250?random=3" alt="Article 3">
+                    <h3>Les innovations du futur</h3>
+                    <p>Plongez dans les technologies émergentes qui changent notre quotidien...</p>
+                    <div class="actions">
+                        <button class="like-btn">❤️ <span>0</span></button>
+                        <button class="comment-btn">💬</button>
+                    </div>
+                    <!-- Liste pour  commentaires -->
+                    <ul class="comments-list" style="display: none;"></ul>
+                </article>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Section témoignages -->
+    <section class="temoignages-section">
+        <h2>Témoignages de nos lecteurs</h2>
+        <div class="temoignage-container">
+            <p id="temoignage-text">"Super magazine, j'adore les articles littéraires!" – Marie</p>
+        </div>
+    </section>
+
+    <!-- Section contact -->
+    <section id="contact" class="contact-form">
+        <h2>Contactez-nous</h2>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Nom</label>
+                <input type="text" id="name" placeholder="Votre nom" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Votre email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Votre message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Envoyer</button>
+            <p id="formMsg"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Mini Magazine - Tous droits réservés</p>
+    </footer>
+
+    <!-- Popup pour les commentaires -->
+    <div class="comment-popup" id="commentPopup">
+        <div class="comment-popup-content">
+            <button class="close-popup">&times;</button>
+            <h3>Commentaires</h3>
+            <div class="existing-comments">
+                <h4>Commentaires existants</h4>
+                <div class="comments-list-popup">
+                    <!-- Les commentaires existants seront ajoutés ici -->
+                </div>
+            </div>
+            <div class="popup-comment-form">
+                <textarea placeholder="Ajoutez votre commentaire..."></textarea>
+                <button class="send-popup-comment">Publier le commentaire</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

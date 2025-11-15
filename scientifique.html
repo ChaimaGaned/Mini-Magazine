@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles Scientifiques - Mini Magazine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mini Magazine</h1>
+    <p>Articles Scientifiques</p>
+</header>
+
+<div class="back-button">
+    <a href="index.html">← Retour à l’accueil</a>
+</div>
+
+<main class="container">
+    <aside class="sidebar">
+        <h2>Catégories</h2>
+        <ul>
+            <li><a href="#" data-page="index.html">Accueil</a></li>
+            <li><a href="#" data-page="litterature.html">Littérature</a></li>
+            <li><a href="#" data-page="technologie.html">Technologie</a></li>
+            <li><a href="#" data-page="sport.html">Sport</a></li>
+        </ul>
+    </aside>
+
+    <section class="articles">
+        <h2>Articles Scientifiques</h2>
+        <div class="grid">
+            <article href="pages/article1.html" class="article-link">
+                <img src="https://picsum.photos/400/250?random=10" alt="Science 1">
+                <h3>Les mystères de l’espace profond</h3>
+                <p>Les astronomes découvrent une galaxie vieille de 13 milliards d’années.</p>
+                <div class="actions">
+                        <button class="like-btn">❤️ <span>0</span></button>
+                        <button class="comment-btn">💬</button>
+                    </div>
+                <!-- Liste pour  commentaires -->
+                    <ul class="comments-list" style="display: none;"></ul>
+            </article>
+            <article href="pages/article1.html" class="article-link">
+                <img src="https://picsum.photos/400/250?random=11" alt="Science 2">
+                <h3>Les progrès de la médecine régénérative</h3>
+                <p>Des chercheurs développent des tissus humains à partir de cellules souches.</p>
+                <div class="actions">
+                        <button class="like-btn">❤️ <span>0</span></button>
+                        <button class="comment-btn">💬</button>
+                    </div>
+                <!-- Liste pour  commentaires -->
+                    <ul class="comments-list" style="display: none;"></ul>
+            </article>
+            <article href="pages/article1.html"class="article-link">
+                <img src="https://picsum.photos/400/250?random=12" alt="Science 3">
+                <h3>L’intelligence artificielle au service de la science</h3>
+                <p>Comment l’IA accélère les découvertes scientifiques à travers le monde.</p>
+                <div class="actions">
+                        <button class="like-btn">❤️ <span>0</span></button>
+                        <button class="comment-btn">💬</button>
+                    </div>
+                    <!-- Liste pour  commentaires -->
+                    <ul class="comments-list" style="display: none;"></ul>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Mini Magazine - Tous droits réservés</p>
+</footer>
+<p>
+        <a href="https://jigsaw.w3.org/css-validator/check/referer">
+            <img style="border:0;width:88px;height:31px"
+                src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                alt="CSS Valide !" />
+        </a>
+    </p>
+
+<script src="script.js"></script>
+</body>
+</html>
